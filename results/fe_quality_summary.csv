@@ -1,0 +1,4 @@
+﻿method,tasks,answer_parse_rate,ols_trace_rate,numeric_completeness,coefficient_report_accuracy,all_numeric_match_rate,interpretation_rate,caveats_rate,alpha_dgp_rmse,beta_dgp_rmse,mean_tokens,mean_runtime_seconds,mean_tool_calls,mean_decisions
+direct,50,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.07401733013833646,0.07783991431113568,825.22,3.0720913934707643,1.0,0.0
+plan_execute,50,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.07401733013833646,0.07783991431113568,1349.98,4.739183330535889,2.0,0.0
+tool_loop,50,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.07401733013833646,0.07783991431113568,2121.74,7.7241157579422,2.0,3.0

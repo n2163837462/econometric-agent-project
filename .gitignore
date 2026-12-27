@@ -10,3 +10,14 @@ data/generated/*.csv
 !data/generated/.gitkeep
 
 !results/v55_v5_*.csv
+
+!results/fe_*.csv
+
+# Local backups and temporary files
+README_v4_backup.md
+v4_results_backup.zip
+tatus --short
+**/*backup*.py
+**/*before_json_fix*.py
+**/*old_test.jsonl
+**/*v001_backup.jsonl

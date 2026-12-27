@@ -1,0 +1,33 @@
+FE IN-HOUSE HARNESS FINAL SCORING
+Task count: 50
+Methods: direct, plan_execute, tool_loop
+Scored records: 150
+Design: paired by identical FE task_id across the three in-house harnesses.
+Independent numerical reference: OLS recomputed from each task CSV using statsmodels.
+Reported-statistic match tolerance: absolute difference <= 1e-6.
+DGP parameter errors are reported separately from sample OLS accuracy.
+Continuous omnibus comparison: Friedman test; pairwise: Wilcoxon signed-rank. Complete ties are reported as statistic=0, p=1.
+Binary omnibus comparison: Cochran's Q; pairwise: exact McNemar.
+Holm adjustment is applied within the omnibus-test family and within the pairwise-test family.
+This evaluation does not score the semantic quality of interpretation beyond checking that text is present.
+
+      method  tasks  answer_parse_rate  ols_trace_rate  numeric_completeness  coefficient_report_accuracy  all_numeric_match_rate  interpretation_rate  caveats_rate  alpha_dgp_rmse  beta_dgp_rmse  mean_tokens  mean_runtime_seconds  mean_tool_calls  mean_decisions
+      direct     50                1.0             1.0                   1.0                          1.0                     1.0                  1.0           1.0        0.074017        0.07784       825.22              3.072091              1.0             0.0
+plan_execute     50                1.0             1.0                   1.0                          1.0                     1.0                  1.0           1.0        0.074017        0.07784      1349.98              4.739183              2.0             0.0
+   tool_loop     50                1.0             1.0                   1.0                          1.0                     1.0                  1.0           1.0        0.074017        0.07784      2121.74              7.724116              2.0             3.0
+
+STATISTICAL TESTS
+                       metric      test  n_complete_tasks  statistic      p_value  holm_adjusted_p_value
+                       tokens  Friedman                50      100.0 1.928750e-22           2.507375e-21
+              runtime_seconds  Friedman                50      100.0 1.928750e-22           2.507375e-21
+              tool_call_count  Friedman                50      100.0 1.928750e-22           2.507375e-21
+               decision_count  Friedman                50      100.0 1.928750e-22           2.507375e-21
+              alpha_dgp_error  Friedman                50        0.0 1.000000e+00           1.000000e+00
+               beta_dgp_error  Friedman                50        0.0 1.000000e+00           1.000000e+00
+         answer_parse_success Cochran_Q                50        0.0 1.000000e+00           1.000000e+00
+            ols_trace_present Cochran_Q                50        0.0 1.000000e+00           1.000000e+00
+      numeric_fields_complete Cochran_Q                50        0.0 1.000000e+00           1.000000e+00
+   coefficient_report_success Cochran_Q                50        0.0 1.000000e+00           1.000000e+00
+all_numeric_results_match_ols Cochran_Q                50        0.0 1.000000e+00           1.000000e+00
+       interpretation_present Cochran_Q                50        0.0 1.000000e+00           1.000000e+00
+              caveats_present Cochran_Q                50        0.0 1.000000e+00           1.000000e+00

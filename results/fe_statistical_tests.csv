@@ -1,0 +1,14 @@
+﻿metric,test,n_complete_tasks,statistic,p_value,holm_adjusted_p_value
+tokens,Friedman,50,100.0,1.9287498479639183e-22,2.507374802353094e-21
+runtime_seconds,Friedman,50,100.0,1.9287498479639183e-22,2.507374802353094e-21
+tool_call_count,Friedman,50,100.0,1.9287498479639183e-22,2.507374802353094e-21
+decision_count,Friedman,50,100.0,1.9287498479639183e-22,2.507374802353094e-21
+alpha_dgp_error,Friedman,50,0.0,1.0,1.0
+beta_dgp_error,Friedman,50,0.0,1.0,1.0
+answer_parse_success,Cochran_Q,50,0.0,1.0,1.0
+ols_trace_present,Cochran_Q,50,0.0,1.0,1.0
+numeric_fields_complete,Cochran_Q,50,0.0,1.0,1.0
+coefficient_report_success,Cochran_Q,50,0.0,1.0,1.0
+all_numeric_results_match_ols,Cochran_Q,50,0.0,1.0,1.0
+interpretation_present,Cochran_Q,50,0.0,1.0,1.0
+caveats_present,Cochran_Q,50,0.0,1.0,1.0
