@@ -1,0 +1,809 @@
+{
+  "task_id": "REAL-PANEL-001",
+  "title": "数字普惠金融与农村居民消费：真实省级面板实证",
+  "platform": "WorkBuddy + GLM",
+  "executed_by": "independent analysis",
+  "data_file": "C:\\Users\\19358\\WorkBuddy\\2026-12-28-00-40-51\\实测文件包\\rural_consumption_panel_2013_2023.csv",
+  "runtime_seconds": 3.44,
+  "inspect": {
+    "rows": 341,
+    "columns": [
+      "prov_key",
+      "province",
+      "year",
+      "ln_real_cons",
+      "ln_dfi",
+      "ln_real_income",
+      "ln_real_gdp",
+      "urban",
+      "service",
+      "coverage_breadth",
+      "usage_depth",
+      "digitization_level",
+      "cpi_used",
+      "cpi_fallback_general"
+    ],
+    "n_variables": 14,
+    "provinces": 31,
+    "province_list": [
+      "上海",
+      "云南",
+      "内蒙古",
+      "北京",
+      "吉林",
+      "四川",
+      "天津",
+      "宁夏",
+      "安徽",
+      "山东",
+      "山西",
+      "广东",
+      "广西",
+      "新疆",
+      "江苏",
+      "江西",
+      "河北",
+      "河南",
+      "浙江",
+      "海南",
+      "湖北",
+      "湖南",
+      "甘肃",
+      "福建",
+      "西藏",
+      "贵州",
+      "辽宁",
+      "重庆",
+      "陕西",
+      "青海",
+      "黑龙江"
+    ],
+    "year_min": 2013,
+    "year_max": 2023,
+    "year_range": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "duplicate_keys": 0,
+    "dtypes": {
+      "prov_key": "str",
+      "province": "str",
+      "year": "int64",
+      "ln_real_cons": "float64",
+      "ln_dfi": "float64",
+      "ln_real_income": "float64",
+      "ln_real_gdp": "float64",
+      "urban": "float64",
+      "service": "float64",
+      "coverage_breadth": "float64",
+      "usage_depth": "float64",
+      "digitization_level": "float64",
+      "cpi_used": "float64",
+      "cpi_fallback_general": "bool"
+    },
+    "missing": {
+      "prov_key": 0,
+      "province": 0,
+      "year": 0,
+      "ln_real_cons": 0,
+      "ln_dfi": 0,
+      "ln_real_income": 0,
+      "ln_real_gdp": 0,
+      "urban": 0,
+      "service": 0,
+      "coverage_breadth": 0,
+      "usage_depth": 0,
+      "digitization_level": 0,
+      "cpi_used": 0,
+      "cpi_fallback_general": 0
+    },
+    "descriptive_stats": {
+      "ln_real_cons": {
+        "count": 341.0,
+        "mean": 9.175980460693994,
+        "std": 0.32486492289819185,
+        "min": 8.204401568657563,
+        "25%": 8.950865995643126,
+        "50%": 9.159041714827737,
+        "75%": 9.401501979451428,
+        "max": 10.037883601283859
+      },
+      "ln_dfi": {
+        "count": 341.0,
+        "mean": 5.615524280684427,
+        "std": 0.319581025381343,
+        "min": 4.745801315727837,
+        "25%": 5.3814530663096045,
+        "50%": 5.682869347628899,
+        "75%": 5.8783924823264195,
+        "max": 6.160857229580263
+      },
+      "ln_real_income": {
+        "count": 341.0,
+        "mean": 9.378551282795826,
+        "std": 0.3550126322209291,
+        "min": 8.509121186043407,
+        "25%": 9.130426259728603,
+        "50%": 9.356634049230722,
+        "75%": 9.593939378796168,
+        "max": 10.371874504705003
+      },
+      "ln_real_gdp": {
+        "count": 341.0,
+        "mean": 10.800100425200762,
+        "std": 0.40820417474013126,
+        "min": 9.948716619694105,
+        "25%": 10.502127148607839,
+        "50%": 10.725380393950253,
+        "75%": 11.04193826682921,
+        "max": 11.924540092058688
+      },
+      "urban": {
+        "count": 341.0,
+        "mean": 0.6094448680351907,
+        "std": 0.12277041250570418,
+        "min": 0.23929999999999998,
+        "25%": 0.5346,
+        "50%": 0.6008,
+        "75%": 0.6711,
+        "max": 0.8959999999999999
+      },
+      "service": {
+        "count": 341.0,
+        "mean": 0.4999090909090909,
+        "std": 0.09012906076057205,
+        "min": 0.32,
+        "25%": 0.447,
+        "50%": 0.498,
+        "75%": 0.529,
+        "max": 0.848
+      },
+      "coverage_breadth": {
+        "count": 341.0,
+        "mean": 272.3184139443683,
+        "std": 92.62806173362249,
+        "min": 74.09,
+        "25%": 193.18,
+        "50%": 275.7889899762238,
+        "75%": 349.6786384011117,
+        "max": 466.540141886536
+      },
+      "usage_depth": {
+        "count": 341.0,
+        "mean": 275.3324922435248,
+        "std": 89.76473136992861,
+        "min": 107.29,
+        "25%": 197.04,
+        "50%": 279.5603803372304,
+        "75%": 341.5329080764249,
+        "max": 510.6944605928759
+      },
+      "digitization_level": {
+        "count": 341.0,
+        "mean": 363.10291595029196,
+        "std": 66.7801345742392,
+        "min": 217.93,
+        "25%": 318.9635502137822,
+        "50%": 383.3044435392015,
+        "75%": 410.01,
+        "max": 476.896436848273
+      },
+      "cpi_used": {
+        "count": 341.0,
+        "mean": 101.81026392961877,
+        "std": 0.9763588965345477,
+        "min": 99.5,
+        "25%": 101.2,
+        "50%": 101.8,
+        "75%": 102.5,
+        "max": 104.6
+      }
+    },
+    "outliers_iqr": {
+      "ln_real_cons": {
+        "count": 1,
+        "lower_fence": 8.274912019930671,
+        "upper_fence": 10.077455955163881
+      },
+      "ln_real_income": {
+        "count": 4,
+        "lower_fence": 8.435156581127256,
+        "upper_fence": 10.289209057397517
+      },
+      "ln_real_gdp": {
+        "count": 4,
+        "lower_fence": 9.692410471275782,
+        "upper_fence": 11.851654944161265
+      },
+      "urban": {
+        "count": 16,
+        "lower_fence": 0.32984999999999987,
+        "upper_fence": 0.8758500000000001
+      },
+      "service": {
+        "count": 21,
+        "lower_fence": 0.32399999999999995,
+        "upper_fence": 0.652
+      },
+      "cpi_used": {
+        "count": 1,
+        "lower_fence": 99.25,
+        "upper_fence": 104.44999999999999
+      }
+    }
+  },
+  "core_regressions": {
+    "twfe_only": {
+      "specification": "twfe_only",
+      "formula": "ln_real_cons ~ ln_dfi + C(prov_key) + C(year)",
+      "nobs": 341,
+      "provinces": 31,
+      "clusters": 31,
+      "coefficient_ln_dfi": 0.5423485049484704,
+      "cluster_se": 0.204309964638162,
+      "t_statistic": 2.654537706513645,
+      "p_value": 0.007941716323131202,
+      "ci95_lower": 0.1419083325750209,
+      "ci95_upper": 0.94278867732192,
+      "r_squared": 0.9769064185500499,
+      "adj_r_squared": 0.9737397401572474,
+      "covariance": "province-clustered"
+    },
+    "macro_controls": {
+      "specification": "macro_controls",
+      "formula": "ln_real_cons ~ ln_dfi + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 341,
+      "provinces": 31,
+      "clusters": 31,
+      "coefficient_ln_dfi": 0.011308162060911784,
+      "cluster_se": 0.2351287847001872,
+      "t_statistic": 0.048093482366826444,
+      "p_value": 0.9616417405145987,
+      "ci95_lower": -0.4495357876801276,
+      "ci95_upper": 0.47215211180195116,
+      "r_squared": 0.9848094673153523,
+      "adj_r_squared": 0.9825514151595264,
+      "covariance": "province-clustered"
+    },
+    "full": {
+      "specification": "full",
+      "formula": "ln_real_cons ~ ln_dfi + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 341,
+      "provinces": 31,
+      "clusters": 31,
+      "coefficient_ln_dfi": -0.015835374703166347,
+      "cluster_se": 0.19998591810234545,
+      "t_statistic": -0.0791824487115257,
+      "p_value": 0.9368875046538752,
+      "ci95_lower": -0.4078005715989403,
+      "ci95_upper": 0.37612982219260754,
+      "r_squared": 0.9860867664663606,
+      "adj_r_squared": 0.9839644088086869,
+      "covariance": "province-clustered"
+    }
+  },
+  "robustness": [
+    {
+      "test": "lagged_index",
+      "formula": "ln_real_cons ~ lag_ln_dfi + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 310,
+      "term": "lag_ln_dfi",
+      "coefficient": 0.07660380904994868,
+      "cluster_se": 0.1563837039611866,
+      "t_statistic": 0.48984521474795895,
+      "p_value": 0.6242434328619684
+    },
+    {
+      "test": "alt_coverage_breadth",
+      "formula": "ln_real_cons ~ np.log(coverage_breadth) + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 341,
+      "term": "np.log(coverage_breadth)",
+      "coefficient": 0.07531262347513577,
+      "cluster_se": 0.13793472563550793,
+      "t_statistic": 0.5460019087154974,
+      "p_value": 0.5850646251722664
+    },
+    {
+      "test": "alt_usage_depth",
+      "formula": "ln_real_cons ~ np.log(usage_depth) + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 341,
+      "term": "np.log(usage_depth)",
+      "coefficient": -0.07680446149121808,
+      "cluster_se": 0.09880704292288374,
+      "t_statistic": -0.7773176812017532,
+      "p_value": 0.4369713658865234
+    },
+    {
+      "test": "alt_digitization_level",
+      "formula": "ln_real_cons ~ np.log(digitization_level) + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 341,
+      "term": "np.log(digitization_level)",
+      "coefficient": 0.0006177294245582754,
+      "cluster_se": 0.10256931369670115,
+      "t_statistic": 0.006022555892154155,
+      "p_value": 0.9951947246859293
+    },
+    {
+      "test": "exclude_municipalities",
+      "formula": "ln_real_cons ~ ln_dfi + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+      "nobs": 297,
+      "term": "ln_dfi",
+      "coefficient": 0.1325652932422928,
+      "cluster_se": 0.23341487013764492,
+      "t_statistic": 0.5679385086482235,
+      "p_value": 0.5700767225806552
+    },
+    {
+      "test": "winsor_1pct",
+      "formula": "ln_real_cons_w ~ ln_dfi_w + ln_real_income_w + ln_real_gdp_w + urban_w + service_w + C(prov_key) + C(year)",
+      "nobs": 341,
+      "term": "ln_dfi_w",
+      "coefficient": -0.03375144432867102,
+      "cluster_se": 0.15346753855807305,
+      "t_statistic": -0.21992562496139384,
+      "p_value": 0.825929079016603
+    }
+  ],
+  "wild_cluster_bootstrap": {
+    "method": "Rademacher wild cluster bootstrap-t",
+    "null_hypothesis": "H0: coefficient of ln_dfi = 0 (fully controlled model)",
+    "repetitions": 1999,
+    "target_reps": 1999,
+    "seed": 20261228,
+    "clusters": 31,
+    "observed_coefficient": -0.015835374703130727,
+    "cluster_se": 0.19998591810041375,
+    "observed_t": -0.07918244871211243,
+    "two_sided_p_value": 0.9425
+  },
+  "trace": [
+    {
+      "stage": "start",
+      "time": 0.0,
+      "description": "读取CSV并检查数据结构"
+    },
+    {
+      "stage": "load_csv",
+      "time": 0.02,
+      "rows": 341,
+      "columns": [
+        "prov_key",
+        "province",
+        "year",
+        "ln_real_cons",
+        "ln_dfi",
+        "ln_real_income",
+        "ln_real_gdp",
+        "urban",
+        "service",
+        "coverage_breadth",
+        "usage_depth",
+        "digitization_level",
+        "cpi_used",
+        "cpi_fallback_general"
+      ]
+    },
+    {
+      "stage": "inspect_done",
+      "time": 0.06,
+      "inspect": {
+        "rows": 341,
+        "columns": [
+          "prov_key",
+          "province",
+          "year",
+          "ln_real_cons",
+          "ln_dfi",
+          "ln_real_income",
+          "ln_real_gdp",
+          "urban",
+          "service",
+          "coverage_breadth",
+          "usage_depth",
+          "digitization_level",
+          "cpi_used",
+          "cpi_fallback_general"
+        ],
+        "n_variables": 14,
+        "provinces": 31,
+        "province_list": [
+          "上海",
+          "云南",
+          "内蒙古",
+          "北京",
+          "吉林",
+          "四川",
+          "天津",
+          "宁夏",
+          "安徽",
+          "山东",
+          "山西",
+          "广东",
+          "广西",
+          "新疆",
+          "江苏",
+          "江西",
+          "河北",
+          "河南",
+          "浙江",
+          "海南",
+          "湖北",
+          "湖南",
+          "甘肃",
+          "福建",
+          "西藏",
+          "贵州",
+          "辽宁",
+          "重庆",
+          "陕西",
+          "青海",
+          "黑龙江"
+        ],
+        "year_min": 2013,
+        "year_max": 2023,
+        "year_range": [
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "duplicate_keys": 0,
+        "dtypes": {
+          "prov_key": "str",
+          "province": "str",
+          "year": "int64",
+          "ln_real_cons": "float64",
+          "ln_dfi": "float64",
+          "ln_real_income": "float64",
+          "ln_real_gdp": "float64",
+          "urban": "float64",
+          "service": "float64",
+          "coverage_breadth": "float64",
+          "usage_depth": "float64",
+          "digitization_level": "float64",
+          "cpi_used": "float64",
+          "cpi_fallback_general": "bool"
+        },
+        "missing": {
+          "prov_key": 0,
+          "province": 0,
+          "year": 0,
+          "ln_real_cons": 0,
+          "ln_dfi": 0,
+          "ln_real_income": 0,
+          "ln_real_gdp": 0,
+          "urban": 0,
+          "service": 0,
+          "coverage_breadth": 0,
+          "usage_depth": 0,
+          "digitization_level": 0,
+          "cpi_used": 0,
+          "cpi_fallback_general": 0
+        },
+        "descriptive_stats": {
+          "ln_real_cons": {
+            "count": 341.0,
+            "mean": 9.175980460693994,
+            "std": 0.32486492289819185,
+            "min": 8.204401568657563,
+            "25%": 8.950865995643126,
+            "50%": 9.159041714827737,
+            "75%": 9.401501979451428,
+            "max": 10.037883601283859
+          },
+          "ln_dfi": {
+            "count": 341.0,
+            "mean": 5.615524280684427,
+            "std": 0.319581025381343,
+            "min": 4.745801315727837,
+            "25%": 5.3814530663096045,
+            "50%": 5.682869347628899,
+            "75%": 5.8783924823264195,
+            "max": 6.160857229580263
+          },
+          "ln_real_income": {
+            "count": 341.0,
+            "mean": 9.378551282795826,
+            "std": 0.3550126322209291,
+            "min": 8.509121186043407,
+            "25%": 9.130426259728603,
+            "50%": 9.356634049230722,
+            "75%": 9.593939378796168,
+            "max": 10.371874504705003
+          },
+          "ln_real_gdp": {
+            "count": 341.0,
+            "mean": 10.800100425200762,
+            "std": 0.40820417474013126,
+            "min": 9.948716619694105,
+            "25%": 10.502127148607839,
+            "50%": 10.725380393950253,
+            "75%": 11.04193826682921,
+            "max": 11.924540092058688
+          },
+          "urban": {
+            "count": 341.0,
+            "mean": 0.6094448680351907,
+            "std": 0.12277041250570418,
+            "min": 0.23929999999999998,
+            "25%": 0.5346,
+            "50%": 0.6008,
+            "75%": 0.6711,
+            "max": 0.8959999999999999
+          },
+          "service": {
+            "count": 341.0,
+            "mean": 0.4999090909090909,
+            "std": 0.09012906076057205,
+            "min": 0.32,
+            "25%": 0.447,
+            "50%": 0.498,
+            "75%": 0.529,
+            "max": 0.848
+          },
+          "coverage_breadth": {
+            "count": 341.0,
+            "mean": 272.3184139443683,
+            "std": 92.62806173362249,
+            "min": 74.09,
+            "25%": 193.18,
+            "50%": 275.7889899762238,
+            "75%": 349.6786384011117,
+            "max": 466.540141886536
+          },
+          "usage_depth": {
+            "count": 341.0,
+            "mean": 275.3324922435248,
+            "std": 89.76473136992861,
+            "min": 107.29,
+            "25%": 197.04,
+            "50%": 279.5603803372304,
+            "75%": 341.5329080764249,
+            "max": 510.6944605928759
+          },
+          "digitization_level": {
+            "count": 341.0,
+            "mean": 363.10291595029196,
+            "std": 66.7801345742392,
+            "min": 217.93,
+            "25%": 318.9635502137822,
+            "50%": 383.3044435392015,
+            "75%": 410.01,
+            "max": 476.896436848273
+          },
+          "cpi_used": {
+            "count": 341.0,
+            "mean": 101.81026392961877,
+            "std": 0.9763588965345477,
+            "min": 99.5,
+            "25%": 101.2,
+            "50%": 101.8,
+            "75%": 102.5,
+            "max": 104.6
+          }
+        },
+        "outliers_iqr": {
+          "ln_real_cons": {
+            "count": 1,
+            "lower_fence": 8.274912019930671,
+            "upper_fence": 10.077455955163881
+          },
+          "ln_real_income": {
+            "count": 4,
+            "lower_fence": 8.435156581127256,
+            "upper_fence": 10.289209057397517
+          },
+          "ln_real_gdp": {
+            "count": 4,
+            "lower_fence": 9.692410471275782,
+            "upper_fence": 11.851654944161265
+          },
+          "urban": {
+            "count": 16,
+            "lower_fence": 0.32984999999999987,
+            "upper_fence": 0.8758500000000001
+          },
+          "service": {
+            "count": 21,
+            "lower_fence": 0.32399999999999995,
+            "upper_fence": 0.652
+          },
+          "cpi_used": {
+            "count": 1,
+            "lower_fence": 99.25,
+            "upper_fence": 104.44999999999999
+          }
+        }
+      }
+    },
+    {
+      "stage": "fit_twfe_only",
+      "time": 0.06
+    },
+    {
+      "stage": "fit_twfe_only_done",
+      "time": 0.1,
+      "result": {
+        "specification": "twfe_only",
+        "formula": "ln_real_cons ~ ln_dfi + C(prov_key) + C(year)",
+        "nobs": 341,
+        "provinces": 31,
+        "clusters": 31,
+        "coefficient_ln_dfi": 0.5423485049484704,
+        "cluster_se": 0.204309964638162,
+        "t_statistic": 2.654537706513645,
+        "p_value": 0.007941716323131202,
+        "ci95_lower": 0.1419083325750209,
+        "ci95_upper": 0.94278867732192,
+        "r_squared": 0.9769064185500499,
+        "adj_r_squared": 0.9737397401572474,
+        "covariance": "province-clustered"
+      }
+    },
+    {
+      "stage": "fit_macro_controls",
+      "time": 0.1
+    },
+    {
+      "stage": "fit_macro_controls_done",
+      "time": 0.11,
+      "result": {
+        "specification": "macro_controls",
+        "formula": "ln_real_cons ~ ln_dfi + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 341,
+        "provinces": 31,
+        "clusters": 31,
+        "coefficient_ln_dfi": 0.011308162060911784,
+        "cluster_se": 0.2351287847001872,
+        "t_statistic": 0.048093482366826444,
+        "p_value": 0.9616417405145987,
+        "ci95_lower": -0.4495357876801276,
+        "ci95_upper": 0.47215211180195116,
+        "r_squared": 0.9848094673153523,
+        "adj_r_squared": 0.9825514151595264,
+        "covariance": "province-clustered"
+      }
+    },
+    {
+      "stage": "fit_full",
+      "time": 0.11
+    },
+    {
+      "stage": "fit_full_done",
+      "time": 0.12,
+      "result": {
+        "specification": "full",
+        "formula": "ln_real_cons ~ ln_dfi + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 341,
+        "provinces": 31,
+        "clusters": 31,
+        "coefficient_ln_dfi": -0.015835374703166347,
+        "cluster_se": 0.19998591810234545,
+        "t_statistic": -0.0791824487115257,
+        "p_value": 0.9368875046538752,
+        "ci95_lower": -0.4078005715989403,
+        "ci95_upper": 0.37612982219260754,
+        "r_squared": 0.9860867664663606,
+        "adj_r_squared": 0.9839644088086869,
+        "covariance": "province-clustered"
+      }
+    },
+    {
+      "stage": "robust_lagged_index",
+      "time": 0.14,
+      "result": {
+        "test": "lagged_index",
+        "formula": "ln_real_cons ~ lag_ln_dfi + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 310,
+        "term": "lag_ln_dfi",
+        "coefficient": 0.07660380904994868,
+        "cluster_se": 0.1563837039611866,
+        "t_statistic": 0.48984521474795895,
+        "p_value": 0.6242434328619684
+      }
+    },
+    {
+      "stage": "robust_alt_coverage_breadth",
+      "time": 0.16,
+      "result": {
+        "test": "alt_coverage_breadth",
+        "formula": "ln_real_cons ~ np.log(coverage_breadth) + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 341,
+        "term": "np.log(coverage_breadth)",
+        "coefficient": 0.07531262347513577,
+        "cluster_se": 0.13793472563550793,
+        "t_statistic": 0.5460019087154974,
+        "p_value": 0.5850646251722664
+      }
+    },
+    {
+      "stage": "robust_alt_usage_depth",
+      "time": 0.17,
+      "result": {
+        "test": "alt_usage_depth",
+        "formula": "ln_real_cons ~ np.log(usage_depth) + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 341,
+        "term": "np.log(usage_depth)",
+        "coefficient": -0.07680446149121808,
+        "cluster_se": 0.09880704292288374,
+        "t_statistic": -0.7773176812017532,
+        "p_value": 0.4369713658865234
+      }
+    },
+    {
+      "stage": "robust_alt_digitization_level",
+      "time": 0.18,
+      "result": {
+        "test": "alt_digitization_level",
+        "formula": "ln_real_cons ~ np.log(digitization_level) + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 341,
+        "term": "np.log(digitization_level)",
+        "coefficient": 0.0006177294245582754,
+        "cluster_se": 0.10256931369670115,
+        "t_statistic": 0.006022555892154155,
+        "p_value": 0.9951947246859293
+      }
+    },
+    {
+      "stage": "robust_exclude_municipalities",
+      "time": 0.2,
+      "result": {
+        "test": "exclude_municipalities",
+        "formula": "ln_real_cons ~ ln_dfi + ln_real_income + ln_real_gdp + urban + service + C(prov_key) + C(year)",
+        "nobs": 297,
+        "term": "ln_dfi",
+        "coefficient": 0.1325652932422928,
+        "cluster_se": 0.23341487013764492,
+        "t_statistic": 0.5679385086482235,
+        "p_value": 0.5700767225806552
+      }
+    },
+    {
+      "stage": "robust_winsor_1pct",
+      "time": 0.21,
+      "result": {
+        "test": "winsor_1pct",
+        "formula": "ln_real_cons_w ~ ln_dfi_w + ln_real_income_w + ln_real_gdp_w + urban_w + service_w + C(prov_key) + C(year)",
+        "nobs": 341,
+        "term": "ln_dfi_w",
+        "coefficient": -0.03375144432867102,
+        "cluster_se": 0.15346753855807305,
+        "t_statistic": -0.21992562496139384,
+        "p_value": 0.825929079016603
+      }
+    },
+    {
+      "stage": "bootstrap_done",
+      "time": 3.44,
+      "result": {
+        "method": "Rademacher wild cluster bootstrap-t",
+        "null_hypothesis": "H0: coefficient of ln_dfi = 0 (fully controlled model)",
+        "repetitions": 1999,
+        "target_reps": 1999,
+        "seed": 20261228,
+        "clusters": 31,
+        "observed_coefficient": -0.015835374703130727,
+        "cluster_se": 0.19998591810041375,
+        "observed_t": -0.07918244871211243,
+        "two_sided_p_value": 0.9425
+      }
+    }
+  ],
+  "failures": []
+}
