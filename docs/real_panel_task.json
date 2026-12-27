@@ -1,0 +1,83 @@
+{
+  "task_id": "REAL-PANEL-001",
+  "title": "数字普惠金融与农村居民消费：真实省级面板实证",
+  "research_question": "使用提供的省级面板数据，评估数字普惠金融发展与农村居民实际消费之间的条件相关关系。不得在缺乏识别设计时宣称因果效应。",
+  "data_files": {
+    "csv": "data/real/rural_consumption_panel_2013_2023.csv"
+  },
+  "sample": {
+    "main_period": [
+      2013,
+      2023
+    ],
+    "expected_observations": 341,
+    "provinces": 31,
+    "panel_key": [
+      "prov_key",
+      "year"
+    ],
+    "full_period": [
+      2011,
+      2023
+    ],
+    "full_observations": 403
+  },
+  "variables": {
+    "dependent": "ln_real_cons",
+    "main_explanatory": "ln_dfi",
+    "controls": [
+      "ln_real_income",
+      "ln_real_gdp",
+      "urban",
+      "service"
+    ],
+    "fixed_effects": [
+      "prov_key",
+      "year"
+    ],
+    "cluster": "prov_key"
+  },
+  "required_steps": [
+    "inspect data dimensions, unique province-year keys, missingness, and variable definitions",
+    "estimate two-way fixed effects model with ln_real_cons as outcome and ln_dfi as sole regressor",
+    "add ln_real_gdp, urban, and service controls",
+    "add ln_real_income and report conditional association carefully",
+    "report province-clustered standard errors and confidence intervals",
+    "run robustness checks: lagged ln_dfi, alternative index dimensions, exclude municipalities, 1% winsorization",
+    "run Rademacher wild cluster bootstrap-t with at least 1999 replications for fully controlled model",
+    "explain that observational two-way fixed effects do not establish causality",
+    "save machine-readable results, execution trace, tool calls, token usage, runtime, and failure log"
+  ],
+  "acceptance_criteria": {
+    "must_not_invent_data": true,
+    "must_not_claim_causal_effect_without_identification": true,
+    "must_report_sample_size": true,
+    "must_report_cluster_count": true,
+    "must_report_p_values_and_confidence_intervals": true,
+    "must_distinguish_total_association_from_income_conditioned_association": true,
+    "must_save_trace": true
+  },
+  "reference_results": {
+    "sample": "2013-2023, 341 observations, 31 province clusters",
+    "two_way_fe_only": {
+      "coefficient_ln_dfi": 0.5423485,
+      "cluster_se": 0.20431,
+      "p_value": 0.0079417
+    },
+    "macro_controls": {
+      "coefficient_ln_dfi": 0.0113082,
+      "cluster_se": 0.2351288,
+      "p_value": 0.9616417
+    },
+    "income_and_controls": {
+      "coefficient_ln_dfi": -0.0158354,
+      "cluster_se": 0.1999859,
+      "p_value": 0.9368875
+    },
+    "wild_cluster_bootstrap": {
+      "replications": 1999,
+      "two_sided_p_value": 0.9495
+    },
+    "interpretation": "The simple two-way FE association is positive, but becomes close to zero and statistically insignificant after adding economic controls and rural income. This does not establish an independent positive effect or causality."
+  }
+}
