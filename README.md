@@ -1,3 +1,51 @@
+﻿# 基于大语言模型的计量经济学 Agent 研究项目（V6）
+
+## V6 完整项目入口
+
+本项目将大语言模型与 Python 计量经济学工具结合，
+实现数据检查、回归估计、诊断检验、稳健推断和结果评价。
+
+### 项目成果
+
+- 自研 Agent：Direct、Plan-Execute、Tool-Loop
+- 外部框架：LangGraph、CrewAI
+- FE：50 项 OLS 任务的三架构对比
+- V5.5：100 项金融回归任务的外部框架 Benchmark
+- V6：真实省级面板数据实证任务
+
+### 项目目录
+
+| 目录 | 内容 |
+|---|---|
+| econagent/ | Agent 与计量工具 |
+| external_benchmark/ | 外部框架实现 |
+| benchmark/ | Benchmark 任务 |
+| data/ | 实验数据与真实数据 |
+| results/ | 实验运行记录与统计结果 |
+| docs/ | 项目说明、实验设计与复现指南 |
+| presentation/ | 项目展示 PPT 与演讲稿 |
+
+### 重要文档
+
+- README_GITHUB_SUPPLEMENT.md：完整成果说明
+- docs/EXPERIMENTS_AND_RESULTS.md：实验结果
+- docs/TASK_DESIGN.md：任务设计
+- docs/REPRODUCIBILITY_AND_SUBMISSION.md：复现与安全说明
+- docs/计量经济学Agent_完整项目说明书.docx：项目说明书
+
+### 核心结论
+
+FE 实验中，Direct 在当前标准化 OLS 任务集上具有较低的 Token 消耗和运行时间。
+
+V5.5 中 LangGraph 与 CrewAI 的严格成功率均为 99%。
+
+V6 使用真实省级面板数据，展示了三种 Agent 执行模式完成实际实证分析的能力。
+
+以上实验属于不同评价场景，不应合并解释。真实数据回归结果也不构成因果识别。
+
+---
+
+## V5.5 原始项目说明（历史归档）
 # 基于大语言模型的计量经济学 Agent 研究项目（V5.5）
 
 ## 1. 项目简介
@@ -436,4 +484,5 @@ Direct 模式在本次任务中具有较低的 Token 消耗和运行时间；Too
 真实面板数据：
 
 - data/real/rural_consumption_panel_2013_2023.csv
+
 
