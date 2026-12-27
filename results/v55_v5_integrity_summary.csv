@@ -1,0 +1,3 @@
+﻿method,records,unique_tasks,duplicates,missing_tasks,unexpected_tasks,scenario_distribution,sha256,status
+langgraph,100,100,0,0,0,"{""combined"": 25, ""normal"": 25, ""heteroskedastic"": 25, ""autocorrelated"": 25}",c890af05eef328cbd7248d824047b510537a9a393a0b84f16b1e5ec951704730,PASS
+crewai,100,100,0,0,0,"{""normal"": 25, ""heteroskedastic"": 25, ""autocorrelated"": 25, ""combined"": 25}",5c7a8bc26cebb7ab0ee28b76bfef9d684b39b93ed70491d57d3e0b4553865b77,PASS

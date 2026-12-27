@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+results/*.jsonl
+results/*.csv
+results/*.log
+!results/.gitkeep
+data/generated/*.csv
+!data/generated/.gitkeep
+
+!results/v55_v5_*.csv

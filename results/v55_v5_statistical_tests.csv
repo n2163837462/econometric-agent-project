@@ -1,0 +1,16 @@
+﻿metric,test,n_pairs,mean_langgraph,mean_crewai,mean_difference_langgraph_minus_crewai,statistic,raw_p,holm_p_within_comparison,significant_holm_0_05,langgraph_only_successes,crewai_only_successes
+total_tokens,Wilcoxon signed-rank,100,9378.23,8031.19,1347.04,163.0,4.611051038250853e-16,6.916576557376279e-15,True,,
+runtime_seconds,Wilcoxon signed-rank,100,8.239186832904815,7.738164367675782,0.5010224652290344,1716.0,0.00540908636227326,0.07572720907182563,False,,
+tool_call_count,Wilcoxon signed-rank,100,5.74,5.75,-0.01,6.0,0.6547208460185769,1.0,False,,
+strict_unnecessary_count,Wilcoxon signed-rank,100,2.0,2.0,0.0,5.0,1.0,1.0,False,,
+strict_efficiency_score,Wilcoxon signed-rank,100,0.495,0.5,-0.005,5.0,0.4795001221869535,1.0,False,,
+evidence_coverage,Wilcoxon signed-rank,75,1.0,1.0,0.0,,1.0,1.0,False,,
+issue_detection_rate,Wilcoxon signed-rank,75,1.0,1.0,0.0,,1.0,1.0,False,,
+false_positive_rate,Wilcoxon signed-rank,25,0.0,0.0,0.0,,1.0,1.0,False,,
+answer_parse_success,Exact McNemar binomial,100,,,,,1.0,1.0,False,1.0,0.0
+ols_result_valid,Exact McNemar binomial,100,,,,,1.0,1.0,False,0.0,0.0
+diagnostic_complete,Exact McNemar binomial,100,,,,,1.0,1.0,False,0.0,1.0
+strict_diagnostic_success,Exact McNemar binomial,100,,,,,1.0,1.0,False,0.0,1.0
+coefficient_report_success,Exact McNemar binomial,100,,,,,1.0,1.0,False,1.0,0.0
+overall_task_success,Exact McNemar binomial,100,,,,,1.0,1.0,False,1.0,1.0
+hac_decision_alignment,Exact McNemar binomial,100,,,,,0.5,1.0,False,0.0,2.0

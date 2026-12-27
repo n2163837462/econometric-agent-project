@@ -1,0 +1,41 @@
+V5.5 V5-100 REPRODUCIBILITY REPORT
+=======================================================
+Python: 3.13.14
+NumPy: 2.5.5
+Pandas: 3.1.2
+SciPy: 1.18.1
+Official task file SHA256: 94bcb20e9ab0ab002302481dba2378a5e5262db1f53a082f05357752fa82fa73
+Scored records: 200
+Methods: LangGraph, CrewAI
+Tasks per method: 100
+Scenarios: 25 normal, 25 heteroskedastic, 25 autocorrelated, 25 combined
+
+SCORING
+-------------------------------------------------------
+Original scoring function: V5.3 evaluate_record
+Original scoring policy preserved.
+Continuous metrics: paired Wilcoxon signed-rank test.
+Binary metrics: exact McNemar binomial test.
+Holm correction: within this method-pair test family.
+
+LIMITATIONS
+-------------------------------------------------------
+CrewAI does not expose a comparable decision trace.
+Decision counts are not compared.
+Token accounting may differ between frameworks.
+DW-based autocorrelation detection follows original V5.3 rules.
+Statistical significance does not establish equivalence.
+
+INPUT INTEGRITY
+-------------------------------------------------------
+langgraph: 100 records, PASS, SHA256=c890af05eef328cbd7248d824047b510537a9a393a0b84f16b1e5ec951704730
+crewai: 100 records, PASS, SHA256=5c7a8bc26cebb7ab0ee28b76bfef9d684b39b93ed70491d57d3e0b4553865b77
+
+SUCCESS RATES
+-------------------------------------------------------
+langgraph: 99.0%
+crewai: 99.0%
+
+Failed records: 2
+Original experiment files were not modified.
+No LLM API calls were made.
